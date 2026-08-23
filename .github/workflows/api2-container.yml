@@ -15,15 +15,15 @@ jobs:
     environment: dev
     steps:
     - name: 'Checkout GitHub Action'
-      uses: actions/checkout@v3
+      uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3.7.0
 
     - name: 'Login via Azure CLI'
-      uses: azure/login@v1
+      uses: azure/login@cb79c773a3cfa27f31f25eb3f677781210c9ce3d # v1.6.1
       with:
         creds: ${{ secrets.BU2024519ACASP }}
 
     - name: Build and deploy Container App
-      uses: azure/container-apps-deploy-action@v1
+      uses: azure/container-apps-deploy-action@29ee19866ec987ededd70b8412d9ee241a9102d1 # v1
       with:
         appSourcePath: ${{ github.workspace}}/Node/API2
         acrName: newfoobarnvm
