@@ -51,7 +51,7 @@ function App() {
           Filename: image.name,
           Text_Caption: 'Uploading...',
           info: `Size: ${image.size} bytes, Type: ${image.type}`,
-          URL: "https://nvmstoragequeue.blob.core.windows.net/images/uploading.gif"
+          URL: "https://<account>.blob.core.windows.net/images/uploading.gif"    // Insert account here
         },
       ]);
     })
