@@ -80,7 +80,7 @@ app.post('/api/upload', upload.single("filename"), (req, res) => {
 // Connect to Queue Storage using the Azure Default Credential
 {
   let account = "nvmstoragequeue";
-  let accountKey = "cuJzId+zHCYFGrux4yyoNEFuX/wXRZ1QueX9e1sxhtlGoQfRtCkL0Q2bbxz6WTOZxZSn5qKMTj2z+AStmlsZrg==";
+  let accountKey = "<KEY>"; // Insert account key here
 
   const sharedKeyCredential = new StorageSharedKeyCredential(account, accountKey);
   const queueServiceClient = new QueueServiceClient(`https://${account}.queue.core.windows.net`, sharedKeyCredential);
