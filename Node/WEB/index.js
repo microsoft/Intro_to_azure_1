@@ -79,7 +79,7 @@ app.post('/api/upload', upload.single("filename"), (req, res) => {
 
 // Connect to Queue Storage using the Azure Default Credential
 {
-  let account = "nvmstoragequeue";
+  let account = "<account>"; // Insert storage account here
   let accountKey = "<KEY>"; // Insert account key here
 
   const sharedKeyCredential = new StorageSharedKeyCredential(account, accountKey);
